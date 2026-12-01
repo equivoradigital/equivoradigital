@@ -1,0 +1,9 @@
+# robots.txt for EquivoraDigital (https://equivoradigital.com)
+
+User-agent: *
+Allow: /
+
+# Optional: avoid crawling parameterized/filter variations if your site generates query URLs
+Disallow: /*?*
+
+Sitemap: https://equivoradigital.com/sitemap.xml
